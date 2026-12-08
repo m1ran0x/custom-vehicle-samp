@@ -687,16 +687,5 @@ The following proposal items remain outside this repository and should be finali
 
 ---
 
-## 10. License & Copyright
 
-**Proprietary License — All Rights Reserved**
 
-- **Project:** `CustomVehClient & CustomVehServer`
-- **Copyright:** `Copyright (c) 2026 ScsRoy. All Rights Reserved.`
-- **Full License Text:** See [LICENSE](./LICENSE)
-
-This software and its associated source code, documentation, and binary files are the **proprietary and confidential property of ScsRoy**.
-
-Unauthorized copying, modification, distribution, sublicensing, reverse engineering, or use of this software, via any medium, is strictly prohibited without prior express written permission from **ScsRoy**.
-
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
